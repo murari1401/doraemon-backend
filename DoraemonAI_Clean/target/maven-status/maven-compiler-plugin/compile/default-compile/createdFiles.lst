@@ -1,0 +1,7 @@
+com\doraemon\ai\DoraemonController.class
+com\doraemon\ai\GadgetType.class
+com\doraemon\ai\DoraemonAiApplication.class
+com\doraemon\ai\InteractionLog.class
+com\doraemon\ai\InteractionRepository.class
+com\doraemon\ai\GeminiService.class
+com\doraemon\ai\GadgetRouterService.class
